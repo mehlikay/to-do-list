@@ -1,16 +1,39 @@
-# React + Vite
+# 📝 Todo List Uygulaması
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Eğitim programı kapsamında ReactJS kullanılarak geliştirilmiş modern bir Todo List uygulamasıdır.
 
-Currently, two official plugins are available:
+## 🚀 Canlı Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗 [Netlify Linki] https://js-proje-todo-list.netlify.app/
 
-## React Compiler
+## 📁 Proje Yapısı
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+src/ ├── components/ │ ├── TaskForm.jsx │ ├── TaskList.jsx │ └── TaskItem.jsx ├── pages/ │ └── HomePage.jsx ├── interfaces/ │ └── taskInterface.js ├── App.jsx ├── App.css └── main.jsx
 
-## Expanding the ESLint configuration
+## ⚙️ Kullanılan Teknolojiler
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ReactJS
+- Bootstrap 5
+- Vite
+- JavaScript (ES6+)
+
+## 🛠️ Özellikler
+
+- ✅ Görev ekleme
+- ✅ Görevleri listeleme
+- ✅ Görev güncelleme / düzenleme
+- ✅ Görev silme
+- ✅ Tamamlandı / Bekliyor durumu
+- ✅ Dark mode desteği
+- ✅ Görev istatistikleri (Toplam / Tamamlandı / Bekliyor)
+
+## 💻 Kurulum
+
+```bash
+npm install
+npm run dev
+```
+
+## 📸 Ekran Görüntüsü
+
+![Todo List](./screenshot.png)
